@@ -1,0 +1,1 @@
+-- PostgreSQL tables for products, variants & orders
